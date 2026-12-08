@@ -5,7 +5,7 @@ body {
     padding: 0;
     font-family: sans-serif;
     font-size: 40px;
-    background: #17251e;
+    background: #241519;
     color: #eee9dc;
 }
 
@@ -18,7 +18,7 @@ body {
 .left-panel {
     padding-left: 20px;
     overflow-y: auto;
-    background: #17251e;
+    background: #241519;
 }
 
 .right-panel {
@@ -26,7 +26,7 @@ body {
     flex-direction: column;
     justify-content: flex-start;
     align-items: center;
-    background: #202c24;
+    background: #321c23;
     overflow: hidden;
 }
 
